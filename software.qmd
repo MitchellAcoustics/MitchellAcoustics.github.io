@@ -1,5 +1,5 @@
 ---
-title: "Software"
+title: "Software & Data"
 echo: false
 jupyter: python3
 section-divs: false
@@ -42,7 +42,13 @@ for data in yaml_data[::1]:
     logo_scale = data.get("logo_scale", 1)
     width = 200 * logo_scale
 
-    display(Markdown("## `" + data["title"] + "` {#" + data["title"][0] + "}"))
+    if "section" in data:
+        display(Markdown("# " + data["section"]))
+
+    if "package" in data or "github" in data:
+        display(Markdown("## `" + data["title"] + "`"))
+    else:
+        display(Markdown("## " + data["title"]))
 
     if "logo" in data:
         display(

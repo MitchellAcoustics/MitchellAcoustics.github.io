@@ -8,6 +8,8 @@ keep-ipynb: true
 freeze: auto
 ---
 
+This list was last updated in December 2026. My [Google Scholar profile](https://scholar.google.com/citations?user=xydj7cEAAAAJ&hl=en) has the most recent publications.
+
 ## PhD Thesis
 
 You can download my PhD Thesis, titled [*Predictive Modelling of Complex Urban Soundscapes: Enabling an engineeering approach to soundscape design*](./Andrew%20Mitchell%20PhD%20Thesis%20Final.pdf).

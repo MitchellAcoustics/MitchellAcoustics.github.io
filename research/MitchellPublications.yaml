@@ -2519,4 +2519,495 @@ references:
   title-short: Effects of visual stimulus on soundscape perception
   type: paper-conference
   URL: https://dael.euracoustics.org/confs/landing_pages/fa2023/000732.html
+
+- id: Fang2027Visibilitybased
+  author:
+  - family: Fang
+    given: Xiang
+  - family: Varoudis
+    given: Tasos
+  - family: Oberman
+    given: Tin
+  - family: Mitchell
+    given: Andrew
+  - family: Aletta
+    given: Francesco
+  - family: Kang
+    given: Jian
+  citation-key: Fang2027Visibilitybased
+  container-title: Landscape and Urban Planning
+  DOI: 10.1016/j.landurbplan.2026.105809
+  issued:
+  - year: 2027
+  volume: '278'
+  page: '105809'
+  title: Can visibility-based metrics predict soundscape perception in cities?
+  type: article-journal
+  URL: https://doi.org/10.1016/j.landurbplan.2026.105809
+
+- id: Oberman2026Characterising
+  author:
+  - family: Oberman
+    given: Tin
+  - family: Liang
+    given: Yuqi
+  - family: Aletta
+    given: Francesco
+  - family: Mitchell
+    given: Andrew
+  - family: Kang
+    given: Jian
+  citation-key: Oberman2026Characterising
+  container-title: INTER-NOISE and NOISE-CON Congress and Conference Proceedings
+  DOI: 10.3397/in_2026_0712
+  issued:
+  - year: 2026
+  volume: '274'
+  issue: '1'
+  page: 4389-4395
+  title: Characterising Visual Context for Soundscape Assessment Practices Using Eyetracking
+    in Virtual Reality
+  type: paper-conference
+  URL: https://doi.org/10.3397/in_2026_0712
+
+- id: Zhang2026Generating
+  author:
+  - family: Zhang
+    given: Han
+  - family: Mitchell
+    given: Andrew
+  - family: Kang
+    given: Jian
+  - family: Aletta
+    given: Francesco
+  citation-key: Zhang2026Generating
+  container-title: Buildings
+  DOI: 10.3390/buildings16051019
+  issued:
+  - year: 2026
+  volume: '16'
+  issue: '5'
+  page: '1019'
+  title: 'Generating and Structuring Perceptual Attributes for Dining-Space Soundscapes: A Preparatory
+    Study for PCA Modeling'
+  type: article-journal
+  URL: https://doi.org/10.3390/buildings16051019
+
+- id: Hopwood2026Proposed
+  author:
+  - family: Hopwood
+    given: Llewelyn
+  - family: Dafydd
+    given: Guto
+  - family: Turnbull
+    given: Jenna
+  - family: Mitchell
+    given: Andrew
+  - family: Oberman
+    given: Tin
+  - family: Kang
+    given: Jian
+  - family: Aletta
+    given: Francesco
+  citation-key: Hopwood2026Proposed
+  container-title: Applied Acoustics
+  DOI: 10.1016/j.apacoust.2025.111199
+  issued:
+  - year: 2026
+  volume: '245'
+  page: '111199'
+  title: Proposed Welsh translations for soundscape attributes
+  type: article-journal
+  URL: https://doi.org/10.1016/j.apacoust.2025.111199
+
+- id: Liang2026Review
+  author:
+  - family: Liang
+    given: Yuqi
+  - family: Mitchell
+    given: Andrew
+  - family: Kang
+    given: Jian
+  - family: Aletta
+    given: Francesco
+  citation-key: Liang2026Review
+  container-title: IEEE Transactions on Affective Computing
+  DOI: 10.1109/taffc.2026.3659084
+  issued:
+  - year: 2026
+  volume: '17'
+  issue: '2'
+  page: 1505-1520
+  title: 'A Review of Soundscape Datasets: Challenges and Prospects for Multimodal Research'
+  type: article-journal
+  URL: https://doi.org/10.1109/taffc.2026.3659084
+
+- id: Tong2026Machine
+  author:
+  - family: Tong
+    given: Huan
+  - family: Xia
+    given: Fan
+  - family: Mitchell
+    given: Andrew
+  - family: Aletta
+    given: Francesco
+  - family: Oberman
+    given: Tin
+  - family: Kang
+    given: Jian
+  citation-key: Tong2026Machine
+  container-title: Building and Environment
+  DOI: 10.1016/j.buildenv.2026.114196
+  issued:
+  - year: 2026
+  volume: '292'
+  page: '114196'
+  title: 'Machine learning for predicting soundscape: From individual-level deterministic models
+    to group-level probabilistic models'
+  type: article-journal
+  URL: https://doi.org/10.1016/j.buildenv.2026.114196
+
+- id: Liang2026Urban
+  author:
+  - family: Liang
+    given: Yuqi
+  - family: Aletta
+    given: Francesco
+  - family: Mitchell
+    given: Andrew
+  - family: Kang
+    given: Jian
+  citation-key: Liang2026Urban
+  container-title: Proceedings of the 12th Convention of the European Acoustics Association
+    Forum Acusticum 2026
+  DOI: 10.61782/fa.2026.0116
+  issued:
+  - year: 2026
+  page: 549-553
+  title: 'Urban Soundscape Generation from Video: Domain-Specific Fine-Tuning of a Multimodal
+    AI Model'
+  type: paper-conference
+  URL: https://doi.org/10.61782/fa.2026.0116
+
+- id: Kang2025Soundscape
+  author:
+  - family: Kang
+    given: Jian
+  - family: Fang
+    given: Xiang
+  - family: Aletta
+    given: Francesco
+  - family: Mitchell
+    given: Andrew
+  - family: Oberman
+    given: Tin
+  - family: Cerwén
+    given: Gunnar
+  - family: Chen
+    given: Xiaochao
+  - family: Xiao
+    given: Jieling
+  - family: Mittal
+    given: Prateek
+  citation-key: Kang2025Soundscape
+  container-title: Proceedings of the 11th Convention of the European Acoustics Association
+    Forum Acusticum / EuroNoise 2025
+  DOI: 10.61782/fa.2025.0802
+  issued:
+  - year: 2025
+  page: 4699-4705
+  title: 'Soundscape Practice And Interventions: A Framework'
+  type: paper-conference
+  URL: https://doi.org/10.61782/fa.2025.0802
+
+- id: Aletta2025Introduction
+  author:
+  - family: Aletta
+    given: Francesco
+  - family: Lam
+    given: Bhan
+  - family: Tarlao
+    given: Cynthia
+  - family: Oberman
+    given: Tin
+  - family: Mitchell
+    given: Andrew
+  citation-key: Aletta2025Introduction
+  container-title: The Journal of the Acoustical Society of America
+  DOI: 10.1121/10.0036699
+  issued:
+  - year: 2025
+  volume: '157'
+  issue: '6'
+  page: 4411-4416
+  title: 'Introduction to the special issue on: Advances in soundscape: Emerging trends and
+    challenges in research and practice'
+  type: article-journal
+  URL: https://doi.org/10.1121/10.0036699
+
+- id: Puay2025Soundscape
+  author:
+  - family: Puay
+    given: Reece S.
+  - family: Lam
+    given: Bhan
+  - family: Mitchell
+    given: Andrew
+  - family: Chieng
+    given: Julia
+  citation-key: Puay2025Soundscape
+  container-title: The Journal of the Acoustical Society of America
+  DOI: 10.1121/10.0036661
+  issued:
+  - year: 2025
+  volume: '157'
+  issue: '6'
+  page: 4397-4410
+  title: 'Soundscape and worship experience of contemporary worship music: A case study in Malaysia'
+  type: article-journal
+  URL: https://doi.org/10.1121/10.0036661
+
+- id: Aletta2025Exploring
+  author:
+  - family: Aletta
+    given: Francesco
+  - family: Zhou
+    given: Ke
+  - family: Mitchell
+    given: Andrew
+  - family: Oberman
+    given: Tin
+  - family: Pluchinotta
+    given: Irene
+  - family: Torresin
+    given: Simone
+  - family: Cerwén
+    given: Gunnar
+  - family: Lam
+    given: Bhan
+  - family: Can
+    given: Arnaud
+  - family: Guastavino
+    given: Catherine
+  - family: Tarlao
+    given: Cynthia
+  - family: Lavandier
+    given: Catherine
+  - family: Schulte-Fortkamp
+    given: Brigitte
+  - family: Cobussen
+    given: Marcel
+  - family: Burgess
+    given: Marion
+  - family: Nooshin
+    given: Laudan
+  - family: Payne
+    given: Sarah R.
+  - family: Ratcliffe
+    given: Eleanor
+  - family: Bernatek
+    given: Ruth
+  - family: Hornikx
+    given: Maarten
+  - family: Ma
+    given: Hui
+  - family: Kang
+    given: Jian
+  citation-key: Aletta2025Exploring
+  container-title: npj Acoustics
+  DOI: 10.1038/s44384-025-00003-y
+  issued:
+  - year: 2025
+  volume: '1'
+  issue: '1'
+  title: Exploring the relationships between soundscape quality and public health using a systems
+    thinking approach
+  type: article-journal
+  URL: https://doi.org/10.1038/s44384-025-00003-y
+
+- id: Woodland2024Draft
+  author:
+  - family: Woodland
+    given: L
+  - family: Chieng
+    given: J
+  - family: Fenech
+    given: B
+  - family: Lavia
+    given: L
+  - family: Aletta
+    given: F
+  - family: Kang
+    given: J
+  - family: Mitchell
+    given: Andrew
+  citation-key: Woodland2024Draft
+  container-title: Proceedings of the Institute of Acoustics, Acoustics 2024
+  DOI: 10.25144/23675
+  issued:
+  - year: 2024
+  title: A draft conceptual framework for a new international technical standard on non-acoustic
+    factors
+  type: paper-conference
+  URL: https://doi.org/10.25144/23675
+
+- id: Oberman2024Does
+  author:
+  - family: Oberman
+    given: Tin
+  - family: Mitchell
+    given: Andrew
+  - family: Aletta
+    given: Francesco
+  - family: Kang
+    given: Jian
+  citation-key: Oberman2024Does
+  container-title: INTER-NOISE and NOISE-CON Congress and Conference Proceedings
+  DOI: 10.3397/in_2024_3719
+  issued:
+  - year: 2024
+  volume: '270'
+  issue: '5'
+  page: 6350-6356
+  title: 'How does visual context of urban open spaces drive soundscape pleasantness and eventfulness:
+    a laboratory experiment using a higher order Ambisonics speaker system and immersive virtual
+    reality'
+  type: paper-conference
+  URL: https://doi.org/10.3397/in_2024_3719
+
+- id: Aletta2024Advancing
+  author:
+  - family: Aletta
+    given: Francesco
+  - family: Oberman
+    given: Tin
+  - family: Mitchell
+    given: Andrew
+  - family: Kang
+    given: Jian
+  - family: Consortium
+    given: Satp
+  citation-key: Aletta2024Advancing
+  container-title: INTER-NOISE and NOISE-CON Congress and Conference Proceedings
+  DOI: 10.3397/in_2024_3009
+  issued:
+  - year: 2024
+  volume: '270'
+  issue: '10'
+  page: 1609-1614
+  title: 'Advancing cross-cultural soundscape research: updates from the Soundscape Attributes
+    Translation Project (SATP)'
+  type: paper-conference
+  URL: https://doi.org/10.3397/in_2024_3009
+
+- id: Woodland2024Development
+  author:
+  - family: Woodland
+    given: Lisa
+  - family: Chieng
+    given: Julia
+  - family: Fenech
+    given: Benjamin
+  - family: Lavia
+    given: Lisa
+  - family: Aletta
+    given: Francesco
+  - family: Kang
+    given: Jian
+  - family: Mitchell
+    given: Andrew
+  citation-key: Woodland2024Development
+  container-title: INTER-NOISE and NOISE-CON Congress and Conference Proceedings
+  DOI: 10.3397/in_2024_4068
+  issued:
+  - year: 2024
+  volume: '270'
+  issue: '3'
+  page: 8269-8276
+  title: Development of a conceptual framework for a new international standard on non-acoustic
+    factors
+  type: paper-conference
+  URL: https://doi.org/10.3397/in_2024_4068
+
+- id: Zhang2026Ranking
+  author:
+  - family: Zhang
+    given: Boyan
+  - family: Mitchell
+    given: Andrew
+  - family: Oberman
+    given: Tin
+  - family: Aletta
+    given: Francesco
+  - family: West
+    given: Benjamin
+  - family: Kang
+    given: Jian
+  citation-key: Zhang2026Ranking
+  DOI: 10.2139/ssrn.7175462
+  issued:
+  - year: 2026
+  publisher: SSRN
+  title: Ranking Soundscapes towards sustainable and Relaxing City Public Spaces
+  type: article
+  URL: https://doi.org/10.2139/ssrn.7175462
+
+- id: Kang2025Developments
+  author:
+  - family: Kang
+    given: Jian
+  - family: Aletta
+    given: Francesco
+  - family: Oberman
+    given: Tin
+  - family: Mitchell
+    given: Andrew
+  container-title: Proceedings of the 31st International Congress on Sound and Vibration
+  issued:
+  - year: 2025
+  title: Developments in Soundscape Indices (SSID)
+  type: paper-conference
+  citation-key: Kang2025Developments
+
+- id: Kang2024SingleValue
+  author:
+  - family: Kang
+    given: Jian
+  - family: Mitchell
+    given: Andrew
+  - family: Zhang
+    given: Boyan
+  - family: Aletta
+    given: Francesco
+  - family: Oberman
+    given: Tin
+  container-title: Proceedings of the International Congress on Sound and Vibration
+  issued:
+  - year: 2024
+  title: 'Soundscape Indices (SSID): on the development of a single-value soundscape index'
+  type: paper-conference
+  URL: https://discovery.ucl.ac.uk/id/eprint/10198307
+  citation-key: Kang2024SingleValue
+
+- id: Fang2024Soundwalk
+  author:
+  - family: Fang
+    given: Xiang
+  - family: Varoudis
+    given: Tasos
+  - family: Oberman
+    given: Tin
+  - family: Aletta
+    given: Francesco
+  - family: Mitchell
+    given: Andrew
+  - family: Kang
+    given: Jian
+  container-title: Inter-noise 2024, Nantes, France
+  issued:
+  - year: 2024
+  title: 'Soundwalk syntax: investigating the effect of contextual factors on soundscape perception'
+  type: paper-conference
+  citation-key: Fang2024Soundwalk
 ...

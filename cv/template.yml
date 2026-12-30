@@ -270,15 +270,17 @@ sections:
     title-level: 3
     entries:
 
+      - "Fang, X., Varoudis, T., Oberman, T., *Mitchell, A.*, Aletta, F., & Kang, J. (2027). Can visibility-based metrics predict soundscape perception in cities? _Landscape and Urban Planning_, 278, 105809. https://doi.org/10.1016/j.landurbplan.2026.105809"
+
       - "Zhang, H., *Mitchell, A.*, Kang, J., & Aletta, F. (2026). Generating and Structuring Perceptual Attributes for Dining-Space Soundscapes: A Preparatory Study for PCA Modeling. _Buildings_, 16(5), 1019. https://doi.org/10.3390/buildings16051019"
     
-      - "Hou, Y., Ren, Q., *Mitchell, A.*, Wang, W., Kang, J., Belpaeme, T., & Botteldooren, D. (2026). Soundscape captioning using sound affective quality network and large language model. _IEEE Transactions on Multimedia_. https://doi.org/10.1109/TMM.2026.3651023"
+      - "Hou, Y., Ren, Q., *Mitchell, A.*, Wang, W., Kang, J., Belpaeme, T., & Botteldooren, D. (2026). Soundscape captioning using sound affective quality network and large language model. _IEEE Transactions on Multimedia_, 28, 2186-2200. https://doi.org/10.1109/TMM.2026.3651023"
 
-      - "Liang, Y., *Mitchell, A.*, Kang, J., & Aletta, F. (2026, in press). A Review of Soundscape Datasets: Challenges and Prospects for Multimodal Research. _IEEE Transactions on Affective Computing_. https://https://doi.org/10.1109/TAFFC.2026.3659084"
+      - "Liang, Y., *Mitchell, A.*, Kang, J., & Aletta, F. (2026). A Review of Soundscape Datasets: Challenges and Prospects for Multimodal Research. _IEEE Transactions on Affective Computing_, 17(2), 1505-1520. https://doi.org/10.1109/TAFFC.2026.3659084"
 
       - "Hopwood, L., Dafydd, G., Turnbull, J., *Mitchell, A.*, Oberman, T., Kang, J., & Aletta, F. (2026). Proposed Welsh translations for soundscape attributes. _Applied Acoustics_, 245, 111199. https://doi.org/10.1016/j.apacoust.2025.111199"
 
-      - "Tong, H., Xia, F., *Mitchell, A.*, Aletta, F., Oberman, T., & Kang, J. (2026). Machine Learning for Predicting Soundscape: From Individual-Level Deterministic Models to Group-Level Probabilistic Models. _Building and Environment_, 114196. https://doi.org/10.1016/j.buildenv.2026.114196"
+      - "Tong, H., Xia, F., *Mitchell, A.*, Aletta, F., Oberman, T., & Kang, J. (2026). Machine Learning for Predicting Soundscape: From Individual-Level Deterministic Models to Group-Level Probabilistic Models. _Building and Environment_, 292, 114196. https://doi.org/10.1016/j.buildenv.2026.114196"
 
       - "Puay, R. S., Lam, B., *Mitchell, A.*, & Chieng, J. (2025). Soundscape and worship experience of contemporary worship music: A case study in Malaysia. _The Journal of the Acoustical Society of America_, 157(6), 4397-4410. https://doi.org/10.1121/10.0036661"
 
@@ -358,6 +360,8 @@ sections:
     title-level: 3
     entries:
 
+      - "Zhang, B., *Mitchell, A.*, Oberman, T., Aletta, F., West, B., & Kang, J. (2026). Ranking Soundscapes towards sustainable and Relaxing City Public Spaces. SSRN. https://doi.org/10.2139/ssrn.7175462"
+
       - "*Mitchell, A.*, Oberman, T., Aletta, F., & Kang, J. (2024). Searching for a common understanding of ’soundscape’: A critical look at the definitions and uses of the term. https://doi.org/10.31219/osf.io/6dbnu"
       
       - "Hou, Y., Song, S., Luo, C., *Mitchell, A.*, Ren, Q., Xie, W., Kang, J., Wang, W., & Botteldooren, D. (2023). Joint prediction of audio event and annoyance rating in an urban soundscape by hierarchical graph representation learning. _arXiv Preprint_ arXiv:2308.11980."
@@ -367,6 +371,14 @@ sections:
     title: Conference Papers
     title-level: 3
     entries:
+
+      - "Liang, Y., Aletta, F., *Mitchell, A.*, & Kang, J. (2026). Urban Soundscape Generation from Video: Domain-Specific Fine-Tuning of a Multimodal AI Model. _Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026_, 549-553. https://doi.org/10.61782/fa.2026.0116"
+
+      - "Oberman, T., Liang, Y., Aletta, F., *Mitchell, A.*, & Kang, J. (2026). Characterising Visual Context for Soundscape Assessment Practices Using Eyetracking in Virtual Reality. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 274(1), 4389-4395. https://doi.org/10.3397/in_2026_0712"
+
+      - "Kang, J., Aletta, F., Oberman, T., & *Mitchell, A.* (2025). Developments in Soundscape Indices (SSID). _Proceedings of the 31st International Congress on Sound and Vibration_."
+
+      - "Fang, X., Varoudis, T., Oberman, T., Aletta, F., *Mitchell, A.*, & Kang, J. (2024). Soundwalk syntax: Investigating the effect of contextual factors on soundscape perception. _Inter-noise 2024_, Nantes, France."
     
       - "*Mitchell, A.*, Aletta, F., Oberman, T., Erfanian, M., & Kang, J. (n.d.). A conceptual framework for the practical use of predictive models and Soundscape Indices: Goals, constraints, and applications Presented at _Inter-noise 2023_, Chiba, Greater Tokyo."
       
