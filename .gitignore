@@ -13,3 +13,8 @@ __pychache__
 *_files/libs/
 
 *.log
+
+**/*.quarto_ipynb
+
+# CV PDF is built from cv/template.typ by the pre-render step
+/cv/Mitchell_CV.pdf
