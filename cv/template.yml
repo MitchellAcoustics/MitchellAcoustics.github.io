@@ -1,0 +1,925 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/roaldarbol/academicv/main/cv.typ.schema.json
+
+define: &ucl-bseer University College London, Bartlett School of Environment, Energy & Resources
+define: &ucl-iede University College London, Institute for Environmental Design & Engineering
+define: &ucl-bssc University College London, The Bartlett School of Sustainable Construction
+define: &ati The Alan Turing Institute
+
+# Document settings
+settings:
+  font-heading: "Libertinus Serif"
+  font-body: "Libertinus Serif"
+  fontsize: 11pt
+  spacing-section: 14pt
+  spacing-entry: 0.1em
+  spacing-element: 3pt
+  spacing-line: 5pt
+  color-hyperlink: rgb(50, 120, 180)
+  page:
+    paper: "a4"
+    numbering: "1 / 1"
+    number-align: "center"
+    margin: 2cm
+
+# Personal information
+personal:
+  name: Andrew Mitchell
+  titles:
+    - Senior Data Scientist
+    - Climate Resilience and Sustainability 
+  location:
+    city: London
+    country: UK
+  contact:
+    email: andrew.mitchell.research@gmail.com
+    phone: "+44 (0) 7428 222414"
+    website: https://drandrewmitchell.com
+  profiles:
+    - network: GitHub
+      username: MitchellAcoustics
+      url: https://github.com/MitchellAcoustics
+    - network: LinkedIn
+      username: andrew-mitchell-acoustics
+      url: https://www.linkedin.com/in/andrew-mitchell-acoustics/
+      
+# Section definitions and content
+sections:
+  - key: personal
+    layout: header
+    show: true
+    include: ["titles", "location", "contact"]
+
+  - key: statement
+    layout: prose
+    title: Professional Summary
+    show: false
+    entries:
+      - My research focusses on AI and Machine Learning applications in the built environment, specifically how these methods can enable improvements in design for health and wellbeing in urban spaces. I have developed several open-source software packages, one of which has been integrated into international standards. More recently, my work has explored the broader application of AI tools and techniques in the construction industry and practice; I am currently engaging with projects led by Connected Places Catapult and the Turing Digital Twin Hub on the trustworthiness and assurance of digital twins. I am also heavily involved in promoting open research practices across UCL and my field, through conference and workshop presentations and participating in the UCL Open Research Train the Trainer programme.
+      
+      # - My research has been published in top-tier conferences and journals, and I take pride in mentoring junior data scientists and contributing to open-source projects. I thrive in collaborative environments where I can apply my technical expertise and creative problem-solving skills to tackle challenging real-world problems.
+
+  - key: education
+    layout: timeline
+    primary-element: ["title"]
+    secondary-element: ["institution", "location"]
+    tertiary-element: ["description"]
+    title: Education
+    show: true
+    year-column-width: 9em
+    entries:
+      - institution: *ucl-iede
+        location: UK
+        title: PhD in Environmental Acoustics & Machine Learning
+        start-date: Sep 2018
+        end-date: Sep 2022
+        supervisors: ["Prof Jian Kang", "Dr Phil Symonds"]
+        description: |
+          Thesis: "Predictive Modelling of Complex Urban Soundscapes - Enabling an engineering approach to soundscape design."
+      - institution: Cardiff University
+        location: Wales, UK
+        title: BSc. (Hons.) Physics & Music
+        start-date: Sep 2012
+        end-date: June 2015
+        supervisors: ["Prof Bernard Richardson"]
+        
+  - key: experience
+    layout: timeline
+    primary-element: ["title", "project"]
+    secondary-element: ["institution", "location"]
+    tertiary-element: ["description"]
+    title: Research Experience
+    show: true
+    year-column-width: 9em
+    entries:
+      - title: Honorary Lecturer
+        project: Machine Learning for Environmental Design & Engineering
+        institution: *ucl-bseer
+        start-date: July 2026
+        end-date: Present
+      - title: Lecturer
+        project: AI and Machine Learning for Sustainable Construction
+        institution: *ucl-bssc
+        start-date: June 2024
+        end-date: June 2025
+        description: |
+          Module Lead: BSSC0021 Business Statistics and Data Analytics
+      - title: Senior Research Fellow
+        project: Soundscape Modelling
+        institution: *ucl-iede
+        start-date: June 2022
+        end-date: May 2024
+        description: |
+          Responsible for leading on data analytics and machine learning within the Soundscape Indices project.
+          [Promoted from Research Fellow in Oct 2023.]
+      - title: Visiting Researcher
+        project: Hosted by Dr Pierre Aumond
+        start-date: June 2023
+        description: |
+          Refined a new interpolation method (Acoustic Distance) and developed a novel soundscape mapping approach.
+        institution: |
+          IFSTTAR (The French institute of science and technology for transport, development, and networks) 
+          Université Gustave Eiffel, Nantes, France
+      - title: Academic PI and Challenge Owner
+        project: Alan Turing Institute Data Study Group
+        institution: *ati
+        location: British Library, London, UK
+        start-date: May 2022
+        end-date: Mar 2023
+        description: |
+          Coordinated and provided data for a 5-day Turing Data Study Group exploring deep learning methods for detecting noise annoyance in smart city networks. Edited a research report detailing the resulting trials of 18 proposed models and the group's conclusions.
+      - title: Visiting Scholar
+        project: hosted by Prof Mats Nilsson
+        institution: Stockholm University, Department of Psychology, Psychophysics Research Lab
+        start-date: March 2022
+        description: Hosted by Prof Mats Nilsson
+      - title: Research Assistant
+        project: Catalogue of Soundscape Interventions
+        institution: *ucl-iede
+        start-date: Aug 2021
+        end-date: June 2022
+        description: | 
+          Contributed to the development of a description framework for soundscape interventions and  provided copy editing for the resulting catalogue website.
+      - title: Research Assistant
+        project: Soundscape Attributes Translation Project (SATP)
+        institution: *ucl-iede
+        location: UK
+        start-date: Mar 2021
+        end-date: June 2022
+        description: |
+          Collated datasets from 28 institutions in 18 languages, applying data quality and integrity checks. Conceived and implemented the primary data analysis for the final publication of the project.
+      - title: Research Assistant
+        project: DeLTA (Deep Learning Techniques for noise Annoyance detection)
+        institution: *ucl-iede
+        location: UK
+        start-date: Mar 2021
+        end-date: Sep 2021
+        description: |
+          Co-designed a large scale online data collection and published an open access dataset designed for sound-source based noise annoyance detection.
+      - title: Doctoral Researcher
+        project: Soundscape Indices (SSID)
+        institution: *ucl-iede
+        location: UK
+        start-date: Sep 2021
+        end-date: June 2022
+      # - title: Research Assistant
+      #   institution: University of Illinois, Department of Agricultural Engineering
+      #   location: Champaign, IL
+      #   start-date: July 2013
+      #   end-date: Aug 2013
+      #   description: |
+      #     Assisted Dr Prasanta Kalita in soil erosion analysis and control research to obtain data on slope stability. Developed and deployed experimental methods for the analysis of soil samples.
+
+  - key: industry
+    layout: timeline
+    primary-element: ["title", "project"]
+    secondary-element: ["institution", "location"]
+    tertiary-element: ["description"]
+    title: Industry Experience
+    show: true
+    year-column-width: 9em
+    entries:
+      - title: Senior Data Scientist
+        project: CReDO (Climate Resilience Decision Optimiser)
+        institution: Connected Places Catapult
+        location: London, UK
+        start-date: July 2025
+        end-date: Present
+        description: |
+          - Lead the data science workstream for the Climate Resilience Decision Optimiser (CReDO), a national infrastructure digital twin developed across multiple collaborators and industrial partners. 
+          - Set the strategic direction for data science and modelling, planning and delegating work to data science team against product driven priorities. 
+          - Own modelling delivery and quality: writing production analysis code and network failure models for deployment, building pipelines that unify messy multi-source infrastructure asset data, and designing outputs alongside the user research team. 
+          - Act as the technical voice of the workstream, communicating modelling detail to non-technical users and partners.
+      - title: Soundscape Consultant / Acoustics Engineer
+        institution: Hoare Lea, LLP
+        location: London, UK
+        start-date: June 2019
+        end-date: Mar 2021
+        description: |
+          Led an R&D project developing bespoke software to integrate soundscape assessments with Hoare Lea's in-house smart building systems.
+      - title: Acoustical Consultant
+        institution: Newson Brown Acoustics
+        location: Santa Monica, CA
+        start-date: June 2016
+        end-date: Sep 2018
+        description: |
+          Provided comprehensive technical design reports on over 50 building projects.
+      - title: Junior Acoustical Consultant - Wind Farm Assessments
+        institution: Hayes McKenzie Partnership, Ltd.
+        location: Machynlleth, Wales
+        start-date: July 2015
+        end-date: Apr 2016
+        description: |
+          Specialised in planning assessments for on-shore wind farm developments and noise complaints.
+
+  - key: skills
+    layout: bullet-list
+    title: Technical Skills
+    show: true
+    entries:
+      - "Machine Learning: scikit-learn, pgmpy, PyTorch, Hugging Face Transformers; predictive & probabilistic modelling, model validation, and production deployment"
+      - "Acoustic Signal Analysis: psychoacoustic metrics (loudness, sharpness, roughness), spectral analysis, binaural recordings, large-scale batch audio processing"
+      - "Data Engineering: Python (Polars, pandas, xarray), pipeline orchestration (Hamilton, Dagster), data validation, data architecture design, geospatial analysis; R"
+      - "Software Engineering: open-source package design, development, and maintenance; testing, CI/CD, and documentation for research and production code; Agile project management (Jira)"
+      - "Leadership & Communication: technical leadership of multi-organisation workstreams, mentoring junior data scientists, translating modelling detail for non-technical users"
+
+  - key: open-source
+    layout: timeline
+    title: Contributions to Open Source Software & Data
+    primary-element: ["title", "subtitle"]
+    secondary-element: ["description"]
+    tertiary-element: ["stats"]
+    show: true
+    year-column-width: 5em
+    entries:
+      - title: Soundscape Attributes Translation Project (SATP) Dataset
+        start-date: 2022
+        end-date: 2026 (v1.5)
+        description: |
+          A reference dataset of binaural soundscape recordings evenly covering the soundscape perception space and a set of 19,088 survey responses from 707 participants, across 18 languages. Initially designed for use in a large international translation effort comprising 29 partner research institutions, the reference recordings have since been used as a more general reference dataset for soundscape perception research.
+        stats: "Views: 3,651    Downloads: 2,235"
+        
+      - title: Soundscapy
+        subtitle: A python library for soundscape assessments
+        start-date: 2022
+        end-date: 2025 (v0.8.0)
+        description: |
+          Soundscapy is an open-source python package for analysing and visualising soundscape data. Originally developed as a visualisation tool for my own PhD research, Soundscapy now provides a wide swath of acoustic and psychoacoustic analyses for binaural recordings, optimised for large-scale batch processing. 
+        stats: "PyPI Downloads: 43.18k   Github Stars: 55"
+        
+      - title: circumplex
+        subtitle: Python package for the analysis and visualization of circumplex data
+        start-date: 2023
+        end-date: 2025 (v0.3)
+        description: |
+          Circumplex is a Python package for analyzing and visualizing circumplex data. It provides a set of tools for analyzing and visualizing circumplex data, following the Structural Summary Method.
+        stats: "PyPI Downloads: 11.71k"
+        
+      - title: The International Soundscape Database (ISD)
+        subtitle: An integrated multimedia database of urban soundscape surveys - questionnaires with acoustical and contextual information
+        start-date: 2021
+        end-date: 2024 (v1.0.1)
+        description: |
+          The ISD was developed as part of the SSID project making available the datasets used throughout the SSID-related publications to form a large, cohesive, and ever-growing database of soundscape assessment. As of January 2026, this dataset has been viewed 10,762 times and downloaded 9,423 times.
+        stats: "Views: 10,762    Downloads: 9,423"
+
+      - title: CitySeg
+        subtitle: A flexible and efficient semantic segmentation pipeline for processing images and videos
+        start-date: 2024 (v0.3.1)
+        description: |
+          CitySeg is a flexible and efficient semantic segmentation pipeline for processing images and videos of urban environments. It supports multiple segmentation models and datasets, with capabilities for processing high-resolution inputs and comprehensive result analysis.
+        stats: "PyPI Downloads: 3.1k"
+        
+      - title: rthor
+        subtitle: Python implementation of RTHOR (Randomization test of hypothesized order relations)
+        start-date: 2025 (v0.2.1)
+        description: |
+          rthor is a Python implementation of RTHOR (Randomization Test of Hypothesized Order Relations), a statistical test for circumplex and circular models in correlation matrices.
+        stats: "PyPI Downloads: 2.5k"
+
+      - title: Deep Learning Techniques for noise Annoyance detection (DeLTA) Dataset
+        start-date: 2022 (v1.0)
+        description: |
+          A large-scale database of binaural recordings with weakly-labelled sound source labels and annoyance ratings. Designed for testing ML and deep learning techniques for the prediction of noise annoyance. As of January
+        stats: "Views: 1,088    Downloads: 448"
+      
+  - key: teaching
+    layout: timeline
+    primary-element: ["title", "course"]
+    secondary-element: ["module"]
+    tertiary-element: ["description"]
+    title: Teaching Experience
+    show: true
+    year-column-width: 5em
+    entries:
+      - course: MSci Construction Project Management, UCL BSSC
+        title: Module Lead
+        module: "BSSC0021 Professional Practice 4: Business Statistics and Data Analytics"
+        start-date: 2024/25
+      - course: MSc Digital Innovation in Built Asset Management, UCL BSSC
+        title: Lecturer
+        module: "BIDI0002 Digital Innovation: Collaborative Practice"
+        start-date: 2024/25
+      - course: MSc Digital Innovation in Built Asset Management, UCL BSSC
+        title: Lecturer
+        module: BIDI0008 Space and Workplace Management
+        start-date: 2024/25
+      - course: MSc Digital Innovation in Built Asset Management, UCL BSSC
+        title: Guest Lecturer
+        module: BIDI0003 Principles of Building Information Modelling
+        start-date: 2024/25
+      - course: MBA Major Infrastructure Delivery, UCL BSSC
+        title: Guest Lecturer
+        module: BSSC0007 Controlling Information & Systems
+        start-date: 2024/25
+      - course: MSc Smart Buildings & Digital Engineering, UCL IEDE
+        title: Python Tutor
+        start-date: 2020
+        end-date: 2024
+        description: |
+          Provided weekly instruction and support in Python and machine learning for all SBDE students.
+      - course: MSc Smart Buildings & Digital Engineering, UCL IEDE
+        title: Guest Lecturer
+        module: BENV0119 Machine Learning in Smart Buildings
+        start-date: 2022
+        end-date: 2024
+        description: |
+          Delivered case study lectures on the application of machine learning models in urban soundscapes.
+      - course: MEng Engineering & Architectural Design, UCL IEDE
+        title: Guest Lecturer
+        module: BARC0161 Design Practice 2
+        start-date: 2020
+        end-date: 2024
+        description: |
+          Delivered Structural, Environmental, and Architectural Design tutorialS (SEADS) on noise control in buildings.
+      - course: MSc Smart Buildings & Digital Engineering, UCL IEDE
+        title: Senior Teaching Assistant
+        module: BENV0119 Machine Learning in Smart Buildings
+        start-date: 2020
+        end-date: 2022
+        description: |
+          Co-developed the MLiSB module with Dr Phil Symonds and Dr Nahid Mohajeri. Created and delivered machine learning tutorials with smart building and urban system datasets.
+      - course: MEng Engineering & Architectural Design, UCL IEDE
+        title: Teaching Assistant
+        module: BARC0147 Urban Pysics & BARC0002 Building Physics & Environment
+        start-date: 2018
+        end-date: 2020
+        description: |
+          Demonstrated practical noise measurement methods.
+      - course: MSc Environmental Design & Engineering, UCL IEDE
+        title: Teaching Assistant
+        module: BENV0032 Methods of Environmental Analysis
+        start-date: 2019/20
+        description: |
+          Delivered tutorials on data analytics and statistics.
+
+  - key: supervision
+    layout: timeline
+    title: Supervision Experience
+    show: true
+    primary-element: ["title", "course"]
+    tertiary-element: ["role"]
+    year-column-width: 5em
+    entries:
+      - title: Yuqi Liang
+        course: PhD Environmental Design & Engineering, UCL IEDE
+        start-date: 2024 (Ongoing)
+        thesis: ["Data-centric Approach for Multimodal Soundscape AI and Generation of Urban Soundscapes"]
+        role: Secondary Supervisor
+      - title: Han Zhang
+        course: PhD Environmental Design & Engineering, UCL IEDE
+        start-date: 2025 (Ongoing)
+        thesis: ["Dining Space Acoustic Environment Assessment: An Affective Response Model and a Prediction Model for Acoustic Environment Quality"]
+        role: Subsidiary Supervisor
+      - title: Lydia Musa
+        course: MSc Digital Innovation in Built Asset Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Consideration of Aural Diversity in the design of UCL Study Spaces: Post-Occupancy Evaluation (POE)"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)
+      - title: Yuqing Cai
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Financing as Governance: How Loan Instruments Shape Project M&E and Performance - Evidence and Implications for Project Management"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)
+      - title: Wanjia Chen
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Enhancing Resource Allocation and Risk Management in Public Infrastructure Projects: The Role of Machine Learning and Predictive Analytics"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)
+      - title: Tianyi Cui
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Research on the impact of 5G technology application on the development of new energy industry"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)
+      - title: Haoxuan Feng
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["From Sensors to Standards: Govering AI-Enabled ESG in China's Construction Sector"]
+      - title: Arnav Verma
+        course: MSc Construction Economics & Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["AI-Driven Digital Twins for Construction Project Management: A Cross-Industry Systematic Review of Transferable Capabilities and Integration Frameworks"]
+      - title: Runlin Wang
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Challenge of Building Information Modelling (BIM) adoption for small and medium-sized enterprises: A systematic review"]
+      - title: Weiyi Wang
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Comparative Analysis of Embodied Carbon Prediction Models in Early-Stage Building Design"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)
+      - title: Xixing Yuan
+        course: MSc Project & Enterprise Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["Leveraging AutoML and Low-code AI to Enhance Construction Supply Chain Performance in SMEs: Opportunities, Barriers, and Cross-Sector Insights"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)
+      - title: Xiangyu Zeng
+        course: MSc Digital Engineering Management, UCL BSSC
+        start-date: 2025
+        dissertation: ["The value of social media data in demand forecasting for supply chain management"]
+        role: Primary supervisor (handover to Dr Stergios Mitoulis shortly before submission)        
+      - title: Chi Zhang
+        course: MSc Smart Buildings & Digital Engineering, UCL IEDE
+        start-date: 2023
+        dissertation: ["Soundscape Exposure Duration - Its influence on human perception of soundscape"]
+      - title: Xixi Qin
+        course: MSc Health, Well-being, & Sustainable Buildings, UCL IEDE
+        start-date: 2023
+        dissertation: ["Mechanical sound effects on soundscape perception and human anxiety - A comparative study in park and road environments"]
+      - title: Shiqi Huang
+        course: MSc Environmental Design & Engineering, UCL IEDE
+        start-date: 2022
+        dissertation: ["A predictive model for soundscape perception based on landscape type"]
+      - title: Zhoushu Sun
+        course: MSc Smart Buildings & Digital Engineering, UCL IEDE
+        start-date: 2021
+        dissertation: ["Comparison of non-linear machine learning algorithms for predictive modeling of Soundscape Pleasantness and Eventfulness"]
+      - title: Yan Zhang
+        course: MSc Smart Buildings & Digital Engineering, UCL IEDE
+        start-date: 2021
+        dissertation: ["The relevance between the sound sources and the mood of passer-by in various types of open environments"]
+      - title: Veronica Rugeles Allen
+        course: MSc Environmental Design & Engineering, UCL IEDE
+        start-date: 2019
+        dissertation: ["Effects of vegetation on soundscape perception: A case study in London"]
+
+  - key: grants
+    layout: timeline
+    primary-element: ["title", "institution"]
+    secondary-element: ["role"]
+    tertiary-element: ["description"]
+    title: Grants & Funding
+    show: true
+    entries:
+      - institution: UCL Research Culture
+        title: Fellowship Incubator Award
+        role: Principal Investigator
+        start-date: Apr 2023
+        description: |
+          Lead applicant for a grant to lead a team developing an open-source web app GUI for soundscape assessment visualisations (based on Soundscapy)
+      - institution: The Alan Turing Institute
+        title: Turing Data Study Group Grant
+        role: Academic Principal Investigator & Challenge Owner
+        start-date: Dec 2022
+        description: |
+          In-kind funding grant worth £20,000 - £40,000 to support running a Turing Data Study Group
+      - institution: UK Acoustics Network (UKAN+)
+        title: Early Careers Group Support Funding
+        role: Co-Investigator
+        start-date: 2022
+        end-date: 2024
+        description: |
+          £2,000 p/a support funding to develop, host, and produce The Rest Is Just Noise podcast.
+      - institution: UKRI Research England
+        title: Research Capital Investment Fund (RCIF)
+        role: Co-Investigator
+        start-date: June 2020
+        description: |
+          Co-author on a successful £50,469 funding application for an Integrated Modular Environmental Monitoring Suite (LivEnviro)
+      - institution: European Research Council Horizon
+        title: PhD Studentship
+        role: "ERC Advanced Grant no. 740696: Soundscape Indices - SSID"
+        start-date: 2018
+        end-date: 2022
+        description: |
+          Fully-funded 3 year (+6-month extension) PhD Studentship at University College London
+      - institution: UCL Culture Performance Lab
+        title: Monolith Seed Funding
+        start-date: 2019
+        role: Co-Applicant
+
+
+  - key: awards
+    layout: timeline
+    primary-element: ["title", "institution"]
+    secondary-element: ["location"]
+    tertiary-element: ["description"]
+    title: Honors & Awards
+    show: true
+    entries:
+      - institution: Noise Abatement Society, UK
+        title: John Connell Award - Soundscape
+        start-date: 2025
+        description: |
+          Awarded for the Certificate Course in Soundscape Assessment (CCSA) to the Institute of Acoustics (IOA) and the Institute for Environmental Design and Engineering (IEDE), University College London. 
+      - institution: Acoustical Society of America
+        title: Young Investigator Travel Grant
+        location: ASA 2024, Ottawa
+        start-date: 2024
+        description: |
+          Presented by The Committee on Women in Acoustics at ASA 2024 in Ottawa.
+      - institution: Acoustical Society of America
+        title: Science Communication Award
+        start-date: 2023
+        description: |
+          Awarded in the Acoustics Expert in Multimedia category for The Rest is Just Noise podcast.
+      - institution: Noise Abatement Society, UK
+        title: John Connell Award - Soundscape
+        start-date: 2022
+        description: |
+          Awarded for the Soundscape Attributes Translation Project (SATP)
+      - institution: The Alan Turing Institute
+        title: Post doctoral Enrichment Scheme placement
+        start-date: Sep 2021
+        end-date: Mar 2022
+        description: |
+          Highly competitive 6-month placement drawing from PhD students across the UK applying AI or machine learning in original research.
+      - institution: The Alan Turing Institute
+        title: PhD Engagement Scheme placement
+        start-date: Jan
+        end-date: Sep 2021
+        description: |
+          Virtual placement version of the Turing Enrichment Scheme, developed in response to COVID-19 conditions.
+      - institution: Acoustical Society of America, TC-Noise
+        title: Best Paper Award
+        location: ASA San Diego
+        start-date: Dec 2019
+        description: |
+          Awarded for the presentation 'Making cities smarter with new soundscape indices'
+      - institution: UK Acoustics Network
+        title: ECR Travel Grant
+        start-date: 2019
+        
+  - key: professional
+    layout: prose
+    title: Professional Standing
+    show: true
+  - key: citizenship
+    layout: timeline
+    title: Institutional Citizenship
+    primary-element: ["title", "institution"]
+    secondary-element: ["dates"]
+    tertiary-element: ["description"]
+    show: true
+    year-column-width: 6em
+    title-level: 3
+    entries:
+      - title: Nuffield Research Placement Scheme
+        institution: UCL Energy Institute
+        start-date: 2022
+        description: |
+          Assisted Dr Michael Fell and Dr Gesche Huebner by delivering noise assessment tutorials and offering feedback and advice to sixth form pupils from backgrounds underrepresented in HE.
+      - title: "IEDE Research Themes Deputy Lead - Acoustics & Soundscape"
+        institution: UCL IEDE
+        start-date: 2023
+        end-date: 24
+      - title: Sustainability in Higher Education Initiative (SHEI)
+        institution: UCL BSEER
+        start-date: 2019
+        description: |
+          Delivered the SHEI inaugural talk on the implications of AI writing tools in education.
+      - title: UCL R User Group
+        institution: UCL BSEER
+        start-date: 2019
+        end-date: 25
+        description: |
+          Regular attendee & contributor. 6 talks delivered since 2019.
+  - key: standards
+    layout: timeline
+    title: Standards
+    primary-element: ["title", "institution"]
+    secondary-element: ["subtitle"]
+    tertiary-element: ["description"]
+    show: true
+    year-column-width: 6em
+    title-level: 3
+    entries:
+      - title: "ISO/TC 43/SC 1/WG 54"
+        subtitle: "Working Group 54: Acoustics - Soundscape - Perceptual Assessment of Soundscape Quality"
+        start-date: 2024
+        end-date: Present
+        description: |
+          Appointed as the ANSI Independent Expert to the ISO working group on ISO 12913. 
+      - title: "ISO/TC 43/SC 1/WG 68"
+        subtitle: "Working Group 68: Acoustics - Non-acoustic factors influencing the perception, interpretation and response to environmental sounds"
+        start-date: 2025
+        end-date: Present
+        description: |
+          Appointed as the ANSI Independent Expert to the ISO working group on ISO/TS 16755
+  - key: outreach
+    layout: timeline
+    title: Science Outreach & Communication
+    primary-element: ["title", "role"]
+    secondary-element: ["subtitle"]
+    tertiary-element: ["description"]
+    show: true
+    year-column-width: 6em
+    title-level: 3
+    entries:
+      - title: The Rest is Just Noise Podcast
+        role: Host
+        start-date: 2020
+        end-date: Present
+        description: |
+          The Rest Is Just Noise is a monthly podcast exploring the relationship between sound and our cities. As the primary host, each episode I interview an expert guest from fields such as acoustics, architecture, and environmental psychology, to discuss their latest work and introduce our audience to the science, beauty, and noise of urban sound.
+      - title: Across Acoustics
+        subtitle: Podcast of the Acoustical Society of America
+        role: Featured Guest
+        start-date: 2022
+      - title: The Pandemic Sensory Archive
+        role: Expert Guest
+        start-date: 2020
+
+  - key: editing
+    layout: timeline
+    title: Editing
+    primary-element: ["title", "journal"]
+    secondary-element: ["subtitle"]
+    show: true
+    year-column-width: 6em
+    title-level: 3
+    entries:
+      - title: Associate Editor - Noise
+        journal: JASA Express Letters
+        start-date: 2024
+        end-date: Present
+      - title: Guest Editor
+        journal: Journal of the Acoustical Society of America & JASA EL Special Issue
+        subtitle: "Advances in Soundscape: Emerging Trends and Challenges in Research and Practice"
+        end-date: June 2025
+      - title: Guest Editor
+        journal: Elsevier Applied Acoustics Special Issue
+        subtitle: "Soundscape Attributes Translation: Current Projects and Challenges"
+        end-date: Sep 2024
+      - title: Guest Editor
+        journal: De Gruyter Noise Mapping Special Issue
+        subtitle: "Living with the Pandemic: Reflections on the Urban Sound Consequences of 2 years of the COVID-19 Pandemic"
+        end-date: 2022
+        
+  - key: chair
+    layout: timeline
+    title: Conference chair
+    primary-element: ["title", "location"]
+    secondary-element: ["session"]
+    show: true
+    year-column-width: 6em
+    title-level: 3
+    entries:
+      - title: 184th Meeting of the Acoustical Society of America
+        location: Chicago
+        start-date: 2023
+        session: Artificial Intelligence and Machine Learning
+      - title: 52nd Inter-Noise
+        location: Chiba, Tokyo
+        start-date: 2023
+        session: "Soundscape Evaluations: Towards the Developments of Standards"
+      - title: 51st Inter-Noise
+        location: Glasgow
+        start-date: 2022
+        session: "Sessions: Soundscape & Health and Artificial Intelligence (AI)"
+
+  - key: memberships
+    layout: timeline
+    title: Professional Memberships
+    primary-element: ["institution", "title"]
+    secondary-element: ["details"]
+    show: true
+    year-column-width: 6em
+    title-level: 3
+    entries:
+      - title: Member
+        institution: Acoustical Society of America
+        start-date: 2016
+        end-date: Present
+        details: "Technical Committees: Architectural Acoustics, Noise"
+      - title: Member
+        institution: UK Acoustics Network (UKAN+)
+        start-date: 2018
+        end-date: 2025
+      - title: Student Member
+        institution: Institute of Acoustics
+        start-date: 2015
+        end-date: 2022
+      - title: Researcher & Advisory Board Member
+        institution: International Misophonia Research Network (IMRN)
+        start-date: 2018
+        end-date: 2022
+        
+  - key: cpd
+    layout: timeline
+    title: Continuing Professional Development
+    primary-element: ["title"]
+    secondary-element: ["institution", "location"]
+    tertiary-element: ["description"]
+    show: true
+    title-level: 3
+    year-column-width: 6em
+    entries:
+      - title: "Noise from Air Source Heat Pumps: What do we know in 2023"
+        institution: Institute of Acoustics
+        location: UK
+        start-date: 23 Nov 2023
+        description: |
+          Seminar reviewing the current state of knowledge and policy regarding heat pump noise in the UK.
+      - title: Research Software Engineering
+        institution: The Alan Turing Institute
+        location: London, UK
+        start-date: Jan 2021
+        description: |
+          Week-long course on practical software design for researchers completed during the Turing PhD Enrichment Scheme.
+      - title: Machine Learning for Acoustics Summer School
+        institution: UK Acoustics Network (UKAN)
+        location: UK
+        start-date: Aug 2019
+        description: |
+          Course on the fundamentals of supervised machine learning and how to apply them to acoustics and signal processing.
+
+  - key: reviewing
+    layout: bullet-list
+    title: Reviewing
+    show: true
+    title-level: 3
+    entries:
+      - Applied Acoustics
+      - Journal of the Acoustical Society of America
+      - Nature Scientific Data
+      - Urban Forestry and Urban Greening
+      - IEEE Transactions on Affective Computing
+      - International Journal of Environmental Research & Public Health
+      - People and Nature
+      - Building Acoustics
+      - Building and Environment
+      - ISPRS International Journal of Geo-Information
+      - JASA Express Letters
+        
+  - key: publications
+    layout: prose
+    title: Publications
+    show: true
+    
+  - key: journal-pubs
+    layout: numbered-list
+    title: Peer-Reviewed Journal Papers
+    title-level: 3
+    entries:
+
+      - "Zhang, H., *Mitchell, A.*, Kang, J., & Aletta, F. (2026). Generating and Structuring Perceptual Attributes for Dining-Space Soundscapes: A Preparatory Study for PCA Modeling. _Buildings_, 16(5), 1019. https://doi.org/10.3390/buildings16051019"
+    
+      - "Hou, Y., Ren, Q., *Mitchell, A.*, Wang, W., Kang, J., Belpaeme, T., & Botteldooren, D. (2026). Soundscape captioning using sound affective quality network and large language model. _IEEE Transactions on Multimedia_. https://doi.org/10.1109/TMM.2026.3651023"
+
+      - "Liang, Y., *Mitchell, A.*, Kang, J., & Aletta, F. (2026, in press). A Review of Soundscape Datasets: Challenges and Prospects for Multimodal Research. _IEEE Transactions on Affective Computing_. https://https://doi.org/10.1109/TAFFC.2026.3659084"
+
+      - "Hopwood, L., Dafydd, G., Turnbull, J., *Mitchell, A.*, Oberman, T., Kang, J., & Aletta, F. (2026). Proposed Welsh translations for soundscape attributes. _Applied Acoustics_, 245, 111199. https://doi.org/10.1016/j.apacoust.2025.111199"
+
+      - "Tong, H., Xia, F., *Mitchell, A.*, Aletta, F., Oberman, T., & Kang, J. (2026). Machine Learning for Predicting Soundscape: From Individual-Level Deterministic Models to Group-Level Probabilistic Models. _Building and Environment_, 114196. https://doi.org/10.1016/j.buildenv.2026.114196"
+
+      - "Puay, R. S., Lam, B., *Mitchell, A.*, & Chieng, J. (2025). Soundscape and worship experience of contemporary worship music: A case study in Malaysia. _The Journal of the Acoustical Society of America_, 157(6), 4397-4410. https://doi.org/10.1121/10.0036661"
+
+      - "Aletta, F., Zhou, K., *Mitchell, A.*, Oberman, T., Pluchinotta, I., Torresin, S., ... & Kang, J. (2025). Exploring the relationships between soundscape quality and public health using a systems thinking approach. _npj Acoustics_, 1(1), 3. https://doi.org/10.1038/s44384-025-00003-y"
+
+      - "Aletta, F., Astolfi, A., Kang, J., Oberman, T., & *Mitchell, A.* (2025). Soundscape attributes translation: Current projects and challenges (Editorial). _Applied Acoustics_, 228, 110305 https://doi.org/10.1016/j.apacoust.2024.110305."
+
+      - "*Mitchell, A.*, Aletta, F., Oberman, T., & Kang, J. (2024). Soundscape Perception Indices (SPIs): Developing context-dependent single value scores of multidimensional soundscape perceptual quality. _The Journal of the Acoustical Society of America_, 156(6), 3694-3706. https://doi.org/10.1121/10.0034417"
+
+      - "Fang, X., Aletta, F., *Mitchell, A.*, Oberman, T., & Kang, J. (2024). Determining factors for the appropriateness of soundscapes: A cross-sectional large-sample study in London (UK). _The Journal of the Acoustical Society of America_, 156(5), 3588-3607. https://doi.org/10.1121/10.0034418"
+
+      - "Aletta, F., *Mitchell, A.*, Oberman, T., Kang, J., Khelil, S., Bouzir, T. A. K., ... & Nguyen, T. L. (2024). Soundscape descriptors in eighteen languages: Translation and validation through listening experiments. _Applied Acoustics_, 224, 110109."
+
+      - "Moshona, C. C., Fiebig, A., Aletta, F., Chen, X., Kang, J., *Mitchell, A.*, ... & Schulte-Fortkamp, B. (2024). A framework to characterize and classify soundscape design practices based on grounded theory. _Noise Mapping_, 11(1), 20240002. https://doi.org/10.1515/noise-2024-0002"
+
+      - "Chen, X., Aletta, F., Moshona, C.C., Fiebig, A., Henze, H., Kang, J., *Mitchell, A.*, Oberman, T., Schulte-Fortkamp, B. and Tong, H. (2024). Developing a taxonomy of soundscape interventions from a catalogue of real-world examples. _Acta Acustica_, 8, p.29. https://doi.org/10.1051/aacus/2024027"
+      
+      - "Hou, Y., Kang, B., *Mitchell, A.*, Wang, W. Kang, J., & Botteldooren, D. (2024). Cooperative Scene-Event Modelling for Acoustic Scene Classification. _IEEE/ACM Transactions on Audio, Speech, and Language Processing_ 32, 68-82. https://doi.org/10.1109/TASLP.2023.3323135"
+      
+      - "Hou, Y., Ren, Q., Zhang, H., *Mitchell, A.*, Aletta, F., Kang, J., & Botteldooren, D. (2023). AI-based soundscape analysis: Jointly identifying sound sources and predicting annoyance. _The Journal of the Acoustical Society of America_, 154(5), 3145-3157. https://doi.org/10.1121/10.0022408"
+      
+      - "Kang, J., Aletta, F., Oberman, T., *Mitchell, A.*, Erfanian, M., Tong, H., Torresin, S., Xu, C., Yang, T., & Chen, X. (2023). Supportive soundscapes are crucial for sustainable environments. _Science of the Total Environment_, 855. https://doi.org/10.1016/j.scitotenv.2022.158868"
+      
+      - "Aletta, F., Oberman, T., *Mitchell, A.*, Erfanian, M., & Kang, J. (2023). Soundscape experience of public spaces in different world regions: A comparison between the European and Chinese contexts via a large-scale on-site survey. _The Journal of the Acoustical Society of America_, 154(3), 1710–1734. https://doi.org/10.1121/10.0020842"
+
+      - "Erfanian, M., *Mitchell, A.*, Aletta, F., & Kang, J. (2023). Soundscape Pleasantness and Eventfulness can be mediated by psychological well-being and demographic. _International Journal of Psychology_, 58, 210–211."
+
+      - "Papadakis, N. M., Aletta, F., Kang, J., Oberman, T., *Mitchell, A.*, Aroni, I., & Stavroulakis, G. E. (2023). City, town, village: Potential differences in residents soundscape perception using ISO/TS 12913-2: 2018. _Applied Acoustics_, 213, 109659. https://doi.org/10.1016/j.apacoust.2023.109659"
+
+      - "Vida, J., Almagro, J. A., Garcı́a-Quesada, R., Aletta, F., Oberman, T., *Mitchell, A.*, & Kang, J. (2023). Soundscape attributes in Spanish: A comparison with the English version of the protocol proposed in Method A of the ISO/TS 12913–2. _Applied Acoustics_, 211, 109516. https://doi.org/10.1016/j.apacoust.2023.109516"
+
+      - "Yörükoğlu, P. D., Bayrak, Ö. T., Çoban, N. A., Osma, U. E., Aletta, F., Oberman, T., *Mitchell, A.*, & Kang, J. (2023). Translation of soundscape perceptual attributes from English to Turkish. _Applied Acoustics_, 209, 109391. https://doi.org/10.1016/j.apacoust.2023.109391"
+      
+      - "*Mitchell, A.*, Aletta, F., & Kang, J. (2022). How to analyse and represent quantitative soundscape data. _JASA Express Letters_, 2(3), 37201. https://doi.org/10.1121/10.0009794"
+
+      - "*Mitchell, A.*, Erfanian, M., Soelistyo, C., Oberman, T., Kang, J., Aldridge, R., Xue, J.-H., & Aletta, F. (2022). Effects of soundscape complexity on urban noise annoyance ratings: A large-scale online listening experiment. _International Journal of Environmental Research and Public Health_, 19(22), 14872. https://doi.org/10.3390/ijerph192214872"
+
+      - "Papadakis, N. M., Aletta, F., Kang, J., Oberman, T., *Mitchell, A.*, & Stavroulakis, G. E. (2022). Translation and cross-cultural adaptation methodology for soundscape attributes–A study with independent translation groups from English to Greek. _Applied Acoustics_, 200, 109031. https://doi.org/10.1016/j.apacoust.2022.109031"
+      
+      - "Erfanian, M., *Mitchell, A.*, Aletta, F., & Kang, J. (2021). Psychological well-being and demographic factors can mediate soundscape pleasantness and eventfulness: A large sample study. _Journal of Environmental Psychology_, 77, 101660."
+
+      - "Lionello, M., Aletta, F., *Mitchell, A.*, & Kang, J. (2021). Introducing a method for intervals correction on multiple Likert scales: A case study on an urban soundscape data collection instrument. _Frontiers in Psychology_, 11, 602831."
+
+      - "Manzano, J. V., Pastor, J. A. A., Quesada, R. G., Aletta, F., Oberman, T., *Mitchell, A.*, & Kang, J. (2021). The “sound of silence” in Granada during the COVID-19 lockdown. _Noise Mapping_, 8(1), 16–31."
+
+      - "*Mitchell, A.*, Oberman, T., Aletta, F., Kachlicka, M., Lionello, M., Erfanian, M., & Kang, J. (2021). Investigating urban soundscapes of the COVID-19 lockdown: A predictive soundscape modeling approach. _The Journal of the Acoustical Society of America_, 150(6), 4474–4488. https://doi.org/10.1121/10.0008928"
+
+      - "Tong, H., Aletta, F., *Mitchell, A.*, Oberman, T., & Kang, J. (2021). Increases in noise complaints during the COVID-19 lockdown in Spring 2020: A case study in Greater London, UK. _Science of the Total Environment_, 785, 147213."
+
+      - "Orga, F., *Mitchell, A.*, Freixes, M., Aletta, F., Alsina-Pagès, R. M., & Foraster, M. (2021). Multilevel annoyance modelling of short environmental sound recordings. _Sustainability_, 13(11), 5779."
+
+      - "Vida, J., Almagro, J. A., Garcı́a-Quesada, R., Aletta, F., Oberman, T., *Mitchell, A.*, & Kang, J. (2021). Urban soundscape assessment by visually impaired people: first methodological approach in Granada (Spain). _Sustainability_, 13(24), 13867."
+      
+      - "Aletta, F., Oberman, T., *Mitchell, A.*, Tong, H., & Kang, J. (2020). Assessing the changing urban sound environment during the COVID-19 lockdown period using short-term acoustic measurements. _Noise Mapping_, 7(1), 123–134."
+
+      - "*Mitchell, A.*, Oberman, T., Aletta, F., Erfanian, M., Kachlicka, M., Lionello, M., & Kang, J. (2020). The soundscape indices (SSID) protocol: a method for urban soundscape surveys—questionnaires with acoustical and contextual information. _Applied Sciences_, 10(7), 2397."
+      
+      - "Aletta, F., Oberman, T., *Mitchell, A.*, Erfanian, M., Lionello, M., Kachlicka, M., & Kang, J. (2019). Associations between soundscape experience and self-reported wellbeing in open public urban spaces: a field study. _The Lancet_, 394, S17."
+      
+      - "Erfanian, M., *Mitchell, A. J.*, Kang, J., & Aletta, F. (2019). The psychophysiological implications of soundscape: A systematic review of empirical literature and a research agenda. _International Journal of Environmental Research and Public Health_, 16(19), 3533."
+
+  - key: editorial-pubs
+    layout: numbered-list
+    title: Editorials
+    title-level: 3
+    entries:
+    
+      - "Aletta, F., Lam, B., Tarlao, C., Oberman, T., & *Mitchell, A.* (2025). Introduction to the special issue on: Advances in soundscape: Emerging trends and challenges in research and practice. _The Journal of the Acoustical Society of America_, 157(6), 4411–4416. https://doi.org/10.1121/10.0036699"
+      
+      - "Aletta, F., Astolfi, A., Kang, J., Oberman, T., & *Mitchell, A.* (2025). Soundscape attributes translation: Current projects and challenges. In Applied Acoustics (Vol. 228, p. 110305). _Elsevier_."
+
+# Preprints
+  - key: preprints
+    layout: numbered-list
+    title: Preprints
+    title-level: 3
+    entries:
+
+      - "*Mitchell, A.*, Oberman, T., Aletta, F., & Kang, J. (2024). Searching for a common understanding of ’soundscape’: A critical look at the definitions and uses of the term. https://doi.org/10.31219/osf.io/6dbnu"
+      
+      - "Hou, Y., Song, S., Luo, C., *Mitchell, A.*, Ren, Q., Xie, W., Kang, J., Wang, W., & Botteldooren, D. (2023). Joint prediction of audio event and annoyance rating in an urban soundscape by hierarchical graph representation learning. _arXiv Preprint_ arXiv:2308.11980."
+
+  - key: conference-pubs
+    layout: numbered-list
+    title: Conference Papers
+    title-level: 3
+    entries:
+    
+      - "*Mitchell, A.*, Aletta, F., Oberman, T., Erfanian, M., & Kang, J. (n.d.). A conceptual framework for the practical use of predictive models and Soundscape Indices: Goals, constraints, and applications Presented at _Inter-noise 2023_, Chiba, Greater Tokyo."
+      
+      - "Kang, J., Fang, X., Aletta, F., *Mitchell, A.*, Oberman, T., Cerwén, G., Chen, X., Xiao, J., & Mittal, P. (2025). Soundscape Practice And Interventions: A Framework. _Proceedings of the 11th Convention of the European Acoustics Association Forum Acusticum/EuroNoise 2025_, 4699–4705. https://doi.org/10.61782/fa.2025.0802"
+      
+      - "Aletta, F., Oberman, T., *Mitchell, A.*, Kang, J., & others. (2024). Advancing cross-cultural soundscape research: updates from the Soundscape Attributes Translation Project (SATP). _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 270, Article 10. https://doi.org/10.3397/IN_2024_3009"
+      
+      - "Kang, J., *Mitchell, A.*, Zhang, B., Aletta, F., & Oberman, T. (2024). Soundscape Indices (SSID): on the Development of a Single-Value Soundscape Index. _Proceedings of the International Congress on Sound and Vibration_. https://discovery.ucl.ac.uk/id/eprint/10198307"
+      
+      - "*Mitchell, A.* (2024). Soundscapy: A python package for soundscape assessment and analysis. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 270, 4029–4039. https://doi.org/10.3397/IN_2024_3404"
+      
+      - "Oberman, T., *Mitchell, A.*, Aletta, F., & Kang, J. (2024). How does visual context of urban open spaces drive soundscape pleasantness and eventfulness: a laboratory experiment using a higher order Ambisonics speaker system and immersive virtual reality. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 270, Article 5. https://doi.org/10.3397/IN_2024_3719"
+      
+      - "Woodland, L., Chieng, J., Fenech, B., Lavia, L., Aletta, F., Kang, J., & *Mitchell, A.* (2024). A draft conceptual framework for a new international technical standard on nonacoustic factors. _Proceedings of the Institute of Acoustics_, 46. https://doi.org/10.25144/23675"
+      
+      - "Woodland, L., Chieng, J., Fenech, B., Lavia, L., Aletta, F., Kang, J., & *Mitchell, A.* (2024). Development of a conceptual framework for a new international standard on non-acoustic factors. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 270, Article 3 https://doi.org/10.3397/IN_2024_4068."
+      
+      - "Aletta, F., Oberman, T., *Mitchell, A.*, Kang, J., Nguyen, T., Xie, H., Antunes, S., Khelil, S., Lam, B., Chieng, J., & others. (2023). Preliminary results of the Soundscape Attributes Translation Project (SATP): lessons learned and next steps. _Proceedings of Forum Acusticum_, 701–705."
+      
+      - "Harvie-Clark, J., Pitone, R. R., Pereira, L., & *Mitchell, A.* (2023). Integrating acoustics engineering and soundscape design for an urban park: a case study. _Proceedings of the Institute of Acoustics_, 2049–2056."
+      
+      - "Hou, Y., *Mitchell, A.*, Ren, Q., Aletta, F., Kang, J., & Botteldooren, D. (2023). Exploring annoyance in a soundscape context by joint prediction of sound source and annoyance. _Proceedings of Forum Acusticum_, 10, 921–924."
+      
+      - "Kang, J., Aletta, F., Oberman, T., *Mitchell, A.*, & Erfanian, M. (2023). On the development of soundscape indices (SSID). _Proceedings of the International Congress on Sound and Vibration_, 393."
+      
+      - "Kang, J., Aletta, F., Oberman, T., *Mitchell, A.*, & Erfanian, M. (2023). Subjective evaluation of environmental sounds in context-towards Soundscape Indices (SSID). _Proceedings of Forum Acusticum_."
+      
+      - "*Mitchell, A.*, Aletta, F., Oberman, T., & Kang, J. (2023). How do we define soundscape? _Proceedings of Forum Acusticum_."
+      
+      - "*Mitchell, A.*, Aletta, F., Oberman, T., Erfanian, M., & Kang, J. (2023). A conceptual framework for the practical use of predictive models and soundscape indices: goals, constraints, and applications. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 268, Article 6."
+      
+      - "Moshona, C., Aletta, F., Chen, X., Fiebig, A., Kang, H., *Mitchell, A.*, Oberman, T., Schulte-Fortkamp, B., & Tong, H. (2023). Deriving a typology of soundscape design interventions. _Proceedings of Forum Acusticum_."
+      
+      - "Moshona, C., Aletta, F., Henze, H., Chen, X., *Mitchell, A.*, Oberman, T., Tong, H., Fiebig, A., Kang, J., & Schulte-Fortkamp, B. (2023). What is a soundscape intervention? Exploring definitions and identification criteria and a platform to gather real-world examples. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 265, Article 7."
+      
+      - "Xu, X., Oberman, T., *Mitchell, A.*, Huang, S., Aletta, F., & Kang, J. (2023). Effects of Visual Stimulus on Soundscape Perception: A Pilot Study Using Immersive Virtual Reality (IVR). _Proceedings of Forum Acusticum_."
+      
+      - "Ma Alsina-Pagès, R., Orga, F., Freixes, M., Mallol, R., Aletta, F., *Mitchell, A.*, Kang, J., & Foraster, M. (2020). Urban environment soundscape evaluation: Milan case study of noise events perceptions by citizens. _INTER-NOISE and NOISE-CON Congress and Conference Proceedings_, 261, Article 3."
+      
+      - "Kang, J., Aletta, F., Oberman, T., Erfanian, M., Kachlicka, M., Lionello, M., & *Mitchell, A.* (2019). Towards soundscape indices. _Proceedings of the 23rd International Congress on Acoustics_, Aachen, Germany, 9–13."
+
+
+
+# Conference presentations
+  - key: conference-talks
+    layout: numbered-list
+    title: Conference Presentations
+    title-level: 3
+    entries:      
+      - "*Mitchell, A.*, Aletta, F., Oberman, T., & Kang, J. (2024). Soundscape Perception Indices (SPI) - A unified framework for creating soundscape perception indices based on the SSID Protocol. _The Journal of the Acoustical Society of America, 155(3_Supplement)_, A301–A301. https://doi.org/10.1121/10.0027579"
+      
+      - "Aletta, F., Zhou, K., Oberman, T., *Mitchell, A.*, Pluchinotta, I., Torresin, S., Cerwén, G., & Kang, J. (2024). Applying systems thinking in soundscape research and practice. _The Journal of the Acoustical Society of America, 156(4_Supplement)_, A94–A94 https://doi.org/10.1121/10.0035222."
+      
+      - "Aletta, F., Chen, X., Moshona, C., Kang, J., *Mitchell, A.*, Oberman, T., Schulte-Fortkamp, B., & Fiebig, A. (2024). The Catalogue of Soundscape Interventions (CSI) project—A tool to bridge soundscape research and practice. _The Journal of the Acoustical Society of America, 155(3_Supplement)_, A115–A115."
+      
+      - "Chen, X., Aletta, F., Moshona, C., Henze, H., *Mitchell, A.*, Oberman, T., Tong, H., Fiebig, A., Kang, J., & Schulte-Fortkamp, B. (2023). Developing a taxonomy of soundscape design from real-world examples. _The Journal of the Acoustical Society of America, 153(3_supplement)_, A232–A232."
+      
+      - "*Mitchell, A.*, Brown, E., Deo, R., Hou, Y., Kirton-Wingate, J., Liang, J., Sheinkman, A., Soelistyo, C., Sood, H., Wongprommoon, A., & others. (2023). Deep learning techniques for noise annoyance detection: Results from an intensive workshop at the Alan Turing Institute. _The Journal of the Acoustical Society of America, 153(3_supplement)_, A262–A262."
+      
+      - "Erfanian, M., *Mitchell, A.*, Aletta, F., & Kang, J. (2023). The Impact of Psychological Well-being on Soundscape. _International Journal of Psychology_, 58, 476."
+      
+      - "*Mitchell, A.*, Aletta, F., & Kang, J. (2022). Soundscapy–a new analysis and visualisation method for representing the range of soundscape perceptions. _Aural Diversity Workshop 4: Soundscape and Sound Studies_."
+      
+      - "Kang, J., Aletta, F., Oberman, T., *Mitchell, A.*, & Tong, H. (2021). Acoustic environments and Soundscapes in London during the Spring 2020 Lockdown. _The Journal of the Acoustical Society of America, 149(4_Supplement)_, A27–A27."
+      
+      - "*Mitchell, A.*, Oberman, T., Aletta, F., & Kang, J. (2021). Development of a multi-level predictive soundscape model to assess the soundscapes of public spaces during the covid-19 lockdowns. _The Journal of the Acoustical Society of America, 150(4_Supplement)_, A293–A293."
+      
+      - "*Mitchell, A.*, & Kang, J. (2019). The spectral structure of acoustic time series can predict the perceptual assessment of urban soundscapes. _The Journal of the Acoustical Society of America, 146(4_Supplement)_, 2795."
+      
+      - "*Mitchell, A.*, Aletta, F., Oberman, T., Erfanian, M., Kachlicka, M., Lionello, M., & Kang, J. (2019). Making cities smarter with new soundscape indices. _The Journal of the Acoustical Society of America, 146(4_Supplement)_, 2873."
+
+#  IDK
+# Fang, X., Varoudis, T., Oberman, T., Aletta, F., Mitchell, A., & Kang, J. (n.d.). Soundwalk Syntax-Investigating the effect of contextual factors on soundscape perception.
+
+# - "*Mitchell, A.*, Oberman, T., Aletta, F., Erfanian, M., Kachlicka, M., Lionello, M., & Kang, J. (2021). The International Soundscape Database: An integrated multimedia database of urban soundscape surveys–Questionnaires with acoustical and contextual information. Online. URL: https://www.Zenodo.Org/Record/5914715#. YnwwoGDP00Q."
