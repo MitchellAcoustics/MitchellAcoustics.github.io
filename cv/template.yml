@@ -25,8 +25,8 @@ settings:
 personal:
   name: Andrew Mitchell
   titles:
-    - Senior Data Scientist
-    - Climate Resilience and Sustainability 
+    - Urban Data Science
+    - Environmental Modelling
   location:
     city: London
     country: UK
@@ -51,10 +51,10 @@ sections:
 
   - key: statement
     layout: prose
-    title: Professional Summary
-    show: false
+    title: Research Profile
+    show: true
     entries:
-      - My research focusses on AI and Machine Learning applications in the built environment, specifically how these methods can enable improvements in design for health and wellbeing in urban spaces. I have developed several open-source software packages, one of which has been integrated into international standards. More recently, my work has explored the broader application of AI tools and techniques in the construction industry and practice; I am currently engaging with projects led by Connected Places Catapult and the Turing Digital Twin Hub on the trustworthiness and assurance of digital twins. I am also heavily involved in promoting open research practices across UCL and my field, through conference and workshop presentations and participating in the UCL Open Research Train the Trainer programme.
+      - I am an urban data scientist working on how people experience city environments and how urban systems perform under stress. My research builds predictive and statistical models of environmental perception from surveys and recordings collected in public spaces across multiple cities, and has produced open datasets, software and methods that are now used internationally and referenced in ISO soundscape standards. Since 2025 I have led the data science workstream for a national infrastructure digital twin at Connected Places Catapult, where I design and write the production pipelines and network models that combine geospatial asset data from energy, water and telecoms operators. I combine a strong publication record with hands-on technical leadership, research supervision, and a long-standing commitment to open and reproducible research.
       
       # - My research has been published in top-tier conferences and journals, and I take pride in mentoring junior data scientists and contributing to open-source projects. I thrive in collaborative environments where I can apply my technical expertise and creative problem-solving skills to tackle challenging real-world problems.
 
@@ -184,10 +184,12 @@ sections:
         start-date: July 2025
         end-date: Present
         description: |
-          - Lead the data science workstream for the Climate Resilience Decision Optimiser (CReDO), a national infrastructure digital twin developed across multiple collaborators and industrial partners. 
-          - Set the strategic direction for data science and modelling, planning and delegating work to data science team against product driven priorities. 
-          - Own modelling delivery and quality: writing production analysis code and network failure models for deployment, building pipelines that unify messy multi-source infrastructure asset data, and designing outputs alongside the user research team. 
-          - Act as the technical voice of the workstream, communicating modelling detail to non-technical users and partners.
+          - Lead the data science workstream for the Climate Resilience Decision Optimiser (CReDO), a national digital twin of interdependent urban infrastructure (energy, water and telecoms) developed with multiple asset owners and industrial partners.
+          - Design and personally write the production code: data pipelines that unify messy multi-organisation geospatial asset data (Polars, DuckDB, GeoPandas, GeoParquet), and network failure models of how infrastructure systems and their dependencies fail under weather and climate hazards.
+          - Run expert elicitation with asset managers and civil engineers to characterise asset behaviour and failure under hazard, and build this into the models.
+          - Set the strategic direction for data science and modelling, and act as technical lead for a Senior Data Scientist and a Senior Data Strategist, planning and reviewing their work against product priorities.
+          - Established reproducible data practice for the programme: versioned data loaders, a catalogue of data deliveries, and tracked provenance from raw data to model outputs.
+          - Act as the technical voice of the workstream, designing outputs with the user research team and communicating modelling detail to non-technical users and partners.
       - title: Soundscape Consultant / Acoustics Engineer
         institution: Hoare Lea, LLP
         location: London, UK
