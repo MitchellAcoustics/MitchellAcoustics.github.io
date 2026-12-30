@@ -1,15 +1,15 @@
 ---
 title: "Andrew Mitchell"
-description: "Urban Soundscape Engineering and Analysis"
+description: "Urban Data Science and Soundscape Modelling"
 about: 
     id: hero-heading
     template: trestles
     image-shape: round
     image: /social-card.jpg
     links:
-        - icon: twitter
-          text: Twitter
-          url: "https://twitter.com/AcousticsMan"
+        - icon: linkedin
+          text: LinkedIn
+          url: "https://www.linkedin.com/in/andrew-mitchell-acoustics/"
         - icon: github
           text: Github
           url: "https://github.com/MitchellAcoustics"
@@ -18,7 +18,7 @@ about:
           url: "https://scholar.google.com/citations?user=xydj7cEAAAAJ&hl=en"
         - icon: envelope
           text: Email
-          url: "mailto:a.j.mitchell@ucl.ac.uk"
+          url: "mailto:andrew.mitchell.research@gmail.com"
 listing:
     id: latest-posts
     type: default
@@ -34,9 +34,9 @@ format:
 ---
 
 ::: {#hero-heading}
-I am a Lecturer in Artificial Intelligence and Machine Learning for Sustainable Construction at the [Bartlett School of Sustainable Construction](https://www.ucl.ac.uk/bartlett/construction/) at University College London. My research interests include general uses of AI in the construction industry, the application of machine learning methods to environmental analysis, and soundscape engineering.
+I am a Senior Data Scientist at [Connected Places Catapult](https://cp.catapult.org.uk/) and an Honorary Lecturer at the Bartlett School of Environment, Energy & Resources at University College London. My research uses data science and predictive modelling to understand how people experience urban environments, with a particular focus on urban soundscapes.
 
-My current ongoing projects include the Soundscape Indices (SSID) Horizon 2020 project, the [Soundscapy](https://soundscapy.readthedocs.io/en/latest/) and [Circumplex](https://circumplex.readthedocs.io/en/latest/) Python packages, and the Soundscape Attributes Translation Project (SATP). 
+I currently lead the data science workstream for the Climate Resilience Decision Optimiser (CReDO), a national infrastructure digital twin. I also develop the [Soundscapy](https://soundscapy.readthedocs.io/en/latest/) and [Circumplex](https://circumplex.readthedocs.io/en/latest/) Python packages, and maintain open urban soundscape datasets including the International Soundscape Database and the Soundscape Attributes Translation Project (SATP).
 :::
 
 {{< pagebreak >}}

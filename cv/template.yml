@@ -128,10 +128,9 @@ sections:
         description: |
           Coordinated and provided data for a 5-day Turing Data Study Group exploring deep learning methods for detecting noise annoyance in smart city networks. Edited a research report detailing the resulting trials of 18 proposed models and the group's conclusions.
       - title: Visiting Scholar
-        project: hosted by Prof Mats Nilsson
+        project: Hosted by Prof Mats Nilsson
         institution: Stockholm University, Department of Psychology, Psychophysics Research Lab
         start-date: March 2022
-        description: Hosted by Prof Mats Nilsson
       - title: Research Assistant
         project: Catalogue of Soundscape Interventions
         institution: *ucl-iede
@@ -159,7 +158,7 @@ sections:
         project: Soundscape Indices (SSID)
         institution: *ucl-iede
         location: UK
-        start-date: Sep 2021
+        start-date: Sep 2018
         end-date: June 2022
       # - title: Research Assistant
       #   institution: University of Illinois, Department of Agricultural Engineering
@@ -279,7 +278,7 @@ sections:
       - title: Deep Learning Techniques for noise Annoyance detection (DeLTA) Dataset
         start-date: 2022 (v1.0)
         description: |
-          A large-scale database of binaural recordings with weakly-labelled sound source labels and annoyance ratings. Designed for testing ML and deep learning techniques for the prediction of noise annoyance. As of January
+          A large-scale database of binaural recordings with weakly-labelled sound source labels and annoyance ratings. Designed for testing ML and deep learning techniques for the prediction of noise annoyance.
         stats: "Views: 1,088    Downloads: 448"
       
   - key: teaching

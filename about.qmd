@@ -3,23 +3,23 @@ title: "About"
 sidebar: false
 ---
 
-I am a Lecturer in Artificial Intelligence and Machine Learning for Sustainable Construction at the [Bartlett School of Sustainable Construction](https://www.ucl.ac.uk/bartlett/construction/) at University College London.
+I am a Senior Data Scientist at [Connected Places Catapult](https://cp.catapult.org.uk/), where I lead the data science workstream for the Climate Resilience Decision Optimiser (CReDO), a national infrastructure digital twin. I am also an Honorary Lecturer at the [Bartlett School of Environment, Energy & Resources](https://www.ucl.ac.uk/bartlett/) at University College London.
 
 ### Research Interests
 
-- Soundscape Engineering
-- Machine Learning
-- Data Science
-- Environmental Acoustics
-- Psychoacoustics
+- Urban Data Science
+- Urban Soundscape Modelling
+- Machine Learning and Statistical Modelling
+- Environmental Acoustics and Psychoacoustics
+- Open Research Software and Data
 
-My research applies AI techniques to urban analytics, building on my background in urban soundscape modeling. This work aims to bridge the gap between theoretical AI knowledge and practical applications in sustainable urban development.
+My research is about how people experience urban environments, and how data and predictive modelling can be used to design cities that are better for health and wellbeing. My PhD at UCL developed predictive models of urban soundscape perception from surveys and recordings collected in public spaces across several cities, and I went on to lead the data analytics and machine learning work on the ERC-funded Soundscape Indices (SSID) project as a Senior Research Fellow.
 
-I lead the Business Statistics and Data Analytics module at UCL BSSC and supervise PhD and MSc research in AI applications for the built environment. This work stems from my belief that effective AI solutions in the built environment require both technical skills and domain expertise.
+Much of that work has been released as open datasets and software that others build on: the International Soundscape Database, the Soundscape Attributes Translation Project dataset, and the [Soundscapy](https://soundscapy.readthedocs.io/en/latest/) Python package. I also contribute to the international standards on soundscape (ISO 12913).
 
-Current projects focus on developing predictive models for sustainable urban spaces. I've co-developed course modules on Machine Learning in Smart Buildings and contribute to international standards committees. Previously, I led research at the Alan Turing Institute, developing advanced neural networks for urban environment modeling.
+At Connected Places Catapult I apply the same approach to urban infrastructure. I set the direction for data science and modelling on CReDO and write the production pipelines and network failure models that combine asset data from energy, water and telecoms operators to assess how infrastructure systems fail under climate hazards.
 
-My approach combines academic research with insights from my previous work in professional engineering consulting. I've published 26 papers in high-impact journals across acoustics, ML, and environmental research over the past 5 years. I'm interested in collaborations that advance the use of AI in sustainable construction and smart city technologies.
+From 2024 to 2025 I was a Lecturer in AI and Machine Learning for Sustainable Construction at the UCL Bartlett School of Sustainable Construction, where I led the Business Statistics and Data Analytics module. I have taught Python and machine learning at UCL since 2020, and supervised PhD and MSc research on data science in the built environment. In 2022--23 I was Academic PI and Challenge Owner for an Alan Turing Institute Data Study Group on deep learning for urban noise annoyance. I also spent several years as an acoustics consultant in the UK and US.
 
 ## CV
 
@@ -176,75 +176,5 @@ Researcher & Advisory Board Member, **International Misophonia Research Network 
 :::
 ::: {.text-end}
 2018 - 2022
-:::
-::: -->
-
-
-<!-- ### Teaching
-
-#### Facebook
-::: {.d-flex .justify-content-between}
-::: {}
-Internal datacamp class on designing and analyzing experiments 
-:::
-::: {.text-end}
-2017-2019
-:::
-:::
-
-#### NYU Undergraduate
-::: {.d-flex .justify-content-between}
-::: {}
-TA for Power and Politics in America (under Jonathan Nagler)
-:::
-::: {.text-end}
-Fall 2014
-:::
-:::
-
-::: {.d-flex .justify-content-between}
-::: {}
-TA for Games, Strategy and Politics (under Steven Brams)
-:::
-::: {.text-end}
-Fall 2013
-:::
-:::
-
-#### NYU Graduate
-
-::: {.d-flex .justify-content-between}
-::: {}
-TA for Quantitative Methods II (under Nathaniel Beck)
-:::
-::: {.text-end}
-Spring 2015
-:::
-:::
-
-::: {.d-flex .justify-content-between}
-::: {}
-TA for Quantitative Methods II (under Cyrus Samii)
-:::
-::: {.text-end}
-Spring 2014
-:::
-:::
-
-::: {.d-flex .justify-content-between}
-::: {}
-High Performance Computing Talk for NYU Datalab
-:::
-::: {.text-end}
-February 2014
-:::
-:::
-
-::: {.d-flex .justify-content-between}
-::: {}
-Introduction to R for NYU Datalab
-:::
-::: {.text-end}
-January 2013
 :::
 ::: -->
