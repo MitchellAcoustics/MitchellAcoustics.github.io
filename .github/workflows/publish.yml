@@ -14,25 +14,20 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@v3
-        with:
-          # Install a specific version of uv.
-          version: "0.4.27"
-          enable-cache: true
-          cache-dependency-glob: "uv.lock"
-
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
           # To install LaTeX to build PDF
           tinytex: true
 
-      - name: Set up Python
-        run: uv python install
-
-      - name: Install the project
-        run: uv sync --all-extras --dev
+      # Python, R and their packages (pixi.toml / pixi.lock), put on PATH
+      # for the render step below
+      - name: Set up pixi environment
+        uses: prefix-dev/setup-pixi@v0.11.4
+        with:
+          cache: true
+          locked: true
+          activate-environment: true
 
       - name: Render and Publish
         uses: quarto-dev/quarto-actions/publish@v2
@@ -41,6 +36,3 @@ jobs:
         env:
           QUARTO_PROFILE: production
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Minimize uv cache
-        run: uv cache prune --ci

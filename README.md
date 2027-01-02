@@ -4,17 +4,14 @@
 
 ## Environment management
 
-This project uses `renv` for R environment management. To install the required packages, run the following command:
-
-```r
-renv::restore()
-```
-
-This project uses `venv` for python environment management. To install the required packages, run the following command:
+Python, R and their packages are managed together with [pixi](https://pixi.sh)
+(`pixi.toml`, locked in `pixi.lock`). Quarto itself is installed separately.
 
 ```bash
-source .venv/bin/activate
-pip install -r requirements.txt # or ideally, uv pip install -r requirements.txt
+pixi install              # create the environment in .pixi/
+pixi run preview          # quarto preview, using the environment's Python and R
+pixi add r-<package>      # add an R package (conda-forge)
+pixi add --pypi <package> # add a Python package from PyPI
 ```
 
 ## Building the website
